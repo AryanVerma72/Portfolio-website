@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b64b277;
+  color: white;
+  font-family: "Bitter", serif;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: rgba(40, 44, 138, 0.304);
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+nav ul li a {
+  text-decoration: 0;
+  color: White;
+}
+nav ul li a:hover {
+  color: #0d202f77;
+  font-size: 1.03rem;
+}
+main hr {
+  border: 0;
+  background: rgb(86, 86, 205);
+  height: 1.2px;
+  margin: 70px 80px;
+}
+.left {
+  font-size: 1.5rem;
+}
+.left {
+  font-size: 1.5rem;
+}
+.firstSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 80px 0;
+}
+.firstSection > div {
+  width: 30%;
+}
+.leftSection {
+  font-size: 2.5rem;
+}
+.leftSection .btn1 {
+      padding: 6px;
+    background-color: #2c5475;
+    border: 2px solid #266ba7;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+
+.leftSection .btn2 {
+     padding: 6px;
+    background-color: #ffffff;
+    border: 2px solid #266ba7;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #00223f;
+}
+.rightSection img {
+  width: 90%;
+}
+.purple {
+  color: rgb(86, 86, 205);
+}
+.text-gray {
+  color: rgb(21, 20, 20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.skillA {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+#element {
+  color: rgb(86, 86, 205);
+}
+.secondSection {
+  max-width: 80vw;
+  margin: auto;
+  height: 80vh;
+}
+.secondSection h1 {
+  font-size: 1.9rem;
+}
+
+footer {
+  background-color: rgb(56 67 77);
+  height: 223px;
+}
+.footer {
+  /* display: flex; */
+  padding: 26px;
+  /* justify-content: center; */
+  text-align: center;
+}
+.footer-first {
+  padding: 10px;
+  font-size: 30px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.footer-second {
+  font-size: 15px;
+  font-family: monospace;
+}
+
+.footer3 {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.imageA {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.imageA:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px #8db7db;
+}
+.right ul li:hover {
+  transform: scale(1.05);
+  /* box-shadow: 0 8px 16px #2e3e5a;; */
+  color: #2e3e5a;
+}
+
+.image1 {
+  width: 35px;
+  margin-top: 19px;
+  border-radius: 33px;
+}
+.image2 {
+  width: 33px;
+  margin-top: 19px;
+  border-radius: 4px;
+}
+.image3 {
+  width: 33px;
+  margin-top: 19px;
+  border-radius: 10px;
+}
+.image4 {
+  width: 38px;
+  margin-top: 22px;
+}
+.image5 {
+  width: 22px;
+  margin-top: 21px;
+  border-radius: 19px;
+}
+.footer-fourth {
+  font-size: 1%;
+  font-family: "Poppins", sans-serif;
+  margin-top: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.first {
+  width: 110px;
+  height: 140px;
+  background-color: #bedcf6;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.first:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px #195588;
+}
+.imag {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.image22 {
+  width: 45px;
+}
+.write {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  color: #043057;
+}
+
+.image33 {
+  width: 45px;
+}
+.image44 {
+  width: 45px;
+}
+.image55 {
+  width: 48px;
+  margin-top: -25px;
+}
+.image66 {
+  width: 75px;
+  margin-top: 10px;
+  margin-bottom: -4px;
+}
+.image77 {
+  width: 50px;
+  margin-bottom: -6px;
+}
+.image88 {
+  width: 50px;
+  margin-bottom: -6px;
+}
+.image99 {
+  width: 55px;
+  margin-bottom: -5px;
+}
+.image222 {
+  width: 40%;
+}
+.thirdsection {
+  /* border: 2px solid black; */
+  display: flex;
+  justify-content: flex-start;
+  /* align-items: center; */
+  margin: 130px 15px;
+  background-color: #9ac6eb;
+  padding: 23px;
+  border-radius: 5px;
+}
+
+.mypic {
+  width: 236px;
+  border-radius: 5px;
+  margin-left: 230px;
+}
+
+.rightsection2 ul li {
+  list-style: none;
+  margin-bottom: 5px;
+}
+.leftsection2 {
+  /* border: 2px solid black; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rightsection2 {
+  font-family: "Poppins", sans-serif;
+  color: #052743;
+
+  margin-left: 25px;
+  padding-right: 120px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+.intro {
+  font-weight: 600;
+}
+.about {
+  font-size: 35px;
+  font-weight: bolder;
+  margin-top: 4px;
+  margin-bottom: 6px;
+}
+.bold {
+  font-weight: 700;
+}
+.aboutme {
+  margin-top: 10px;
+  margin-bottom: 7px;
+}
+.italic {
+  margin-bottom: 10px;
+  font-style: italic;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Tablets and smaller (max-width 768px) */
+@media (max-width: 768px) {
+  /* Stack hero section vertically */
+  .firstSection {
+    flex-direction: column;
+    margin: 40px 20px;
+    text-align: center;
+  }
+  .firstSection > div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .rightSection img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* About section stack and resize */
+  .thirdsection {
+    flex-direction: column;
+    align-items: center;
+    margin: 80px 10px;
+    padding: 20px;
+  }
+  .mypic {
+    width: 180px;
+    margin: 0 0 20px 0;
+  }
+  .rightsection2 {
+    margin-left: 0;
+    padding-right: 20px;
+    font-size: 14px;
+  }
+
+  /* Skills grid layout adjusts */
+  .container {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    padding: 0 20px;
+  }
+
+  /* Navigation - column stack */
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 0;
+  }
+}
+
+/* Small phones (max-width 480px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9rem;
+  }
+  .firstSection {
+    margin: 20px 10px;
+  }
+  .container {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    padding: 0 10px;
+  }
+  .mypic {
+    width: 140px;
+  }
+}
